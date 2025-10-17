@@ -1,0 +1,153 @@
+Company,TypeName,Inches,ScreenResolution,Cpu,Ram,Memory,Gpu,OpSys,Weight,Price
+Acer,Aspire,15.6,1920x1080,Intel Core i3,4,,Intel HD Graphics,Windows,2,500
+Acer,Aspire_,15.6,1920x1080,intel core i3,4,1TB HDD,Intel HD Graphics,Windows,2,
+Acer,Aspire,15.6,1920x1080,intel core i3,4,1TB HDD123,Intel HD Graphics,,2,
+Acer,,15.6,1920x1080,Intel Core i3??,4,1TB HDD,Intel HD Graphics,,2,500
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+HP,Pavilion,15.6,1920x1080,,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+Lenovo,,14,1920x1080123,Intel Core i5123,8,256GB SSD,Intel HD Graphics??,Windows,1.6,800
+HP123,,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,,2.2,1200
+Acer,Aspire,15.6xx,,,4,1TB HDD,Intel HD Graphics,Windows,2,500
+Dell,Inspiron,14,1366x768,,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Apple,macbook air,,2560x1600,Intel Core i5_,8,256GB SSD,Intel HD Graphics,,,999
+Dell,,14,1366x768,Intel Core i5,8,1TB HDD,Intel HD Graphics,Windows,1.8,
+,Pavilion,15.6,1920x1080,Intel Core i7,16,,NVIDIA GTX 1050,Windows123,,1200
+Lenovo,,,1920x1080,Intel Core i5,8xx,256GB SSD,Intel HD Graphics,WINDOWS,1.6,800
+Lenovo,ThinkPad??,14,1920x1080,,8,256GB SSD,Intel HD Graphics!!!,Windows,1.6,800
+HP,Pavilion,15.6,1920x1080,Intel Core i7,,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+Lenovo,ThinkPad,14,,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6,800
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5,,,Intel HD Graphics,Windows,1.6,800
+Apple,MacBook Air,13.3,2560x1600,,8,256GB SSD,Intel HD Graphics,macOS!!!,1.25,999
+Dell,Inspiron,14,1366x768,Intel Core i5,8??,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Lenovo,ThinkPad,14.0xx,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6kg,800
+,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,intel hd graphics,Windows,1.8,
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,
+Acer,,,1920x1080??,Intel Core i3,4,1TB HDD,,Windows,2,500??
+HP,Pavilion,15.6,1920x1080,Intel Core i7123,16,512GB SSD,nvidia gtx 1050,Windows,2.2,1200
+Apple,MacBook Air,13.3,2560x1600,intel core i5,8,256GB SSD,INTEL HD GRAPHICS,,,
+Acer,Aspire,15.6,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics,Windows??,2,500kg
+Acer??,Aspire_,15.6,1920x1080,Intel Core i3,,1TB HDD,Intel HD Graphics_,,2,500
+apple,,13.3,,Intel Core i5,8,256GB SSD,Intel HD Graphics,MACOS,1.25,
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8,,INTEL HD GRAPHICS,,1.25,999
+Dell_,Inspiron,,1366x768,,8,1TB HDD,Intel HD Graphics,Windows,1.8,
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8xx,,,macOS,1.25,999
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8xx,256GB SSD,Intel HD Graphics??,macOS,1.25,999
+HP,,15.6,1920x1080,,16kg,512GB SSD,NVIDIA GTX 1050,Windows,2.2,
+dell,Inspiron,14,1366x768,Intel Core i5??,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+HP,Pavilion,15.6,1920x1080,,16,,NVIDIA GTX 1050,Windows_,2.2,1200
+hp,,,1920x1080,,16,512GB SSD,,Windows,2.2,1200
+Dell,Inspiron,14,,intel core i5,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6??,800
+Dell,,,1366x768,Intel Core i5,8,1TB HDD,intel hd graphics,Windows,1.8,650
+,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8kg,,intel hd graphics,,1.25,999
+hp,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+HP,PAVILION,,,Intel Core i7,,512GB SSD,NVIDIA GTX 1050,Windows!!!,2.2,1200
+Apple,macbook air,13.3,2560x1600,,8,,Intel HD Graphics,macOS,,
+HP??,,15.6,1920x1080,,16,512GB SSD,NVIDIA GTX 1050,windows,2.2,1200
+Acer,Aspire,15.6,1920x1080,,,1TB HDD,Intel HD Graphics,Windows,2,500??
+,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,,Windows,1.8,
+Apple,macbook air,13.3,2560x1600123,intel core i5,8,256GB SSD,,MACOS,1.25,999
+Lenovo,,14,1920x1080,Intel Core i5,8,,,,1.6,
+HP,Pavilion,15.6,,Intel Core i7,16GBB,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+Apple,MacBook Air123,,2560X1600,Intel Core i5,8kg,256GB SSD??,Intel HD Graphics,macOS,1.25,999
+HP??,Pavilion,15.6,1920x1080,,16,512GB SSD,NVIDIA GTX 1050,Windows,,
+Apple,,13.3,,Intel Core i5,8,256GB SSD,Intel HD Graphics123,,1.25,
+Dell,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,Intel HD Graphics,,1.8,650
+,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,Intel HD Graphics_,Windows,1.8,650
+Acer,Aspire,15.6,,,4,1TB HDD,Intel HD Graphics,Windows,2,500
+,MacBook Air,13.3,2560x1600,Intel Core i5,,256GB SSD123,Intel HD Graphics,macOS,1.25,999
+,ThinkPad,14,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6xx,
+Apple,,,2560x1600,Intel Core i5,8,256GB SSD,,macOS123,,999
+Acer,Aspire,,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics,Windows_,2,500
+Lenovo123,ThinkPad,14,1920x1080,Intel Core i5,,256GB SSD,Intel HD Graphics,Windows,1.6,800
+APPLE,MacBook Air,13.3,,Intel Core i5,8xx,256GB SSD,Intel HD Graphics,macOS,1.25,999
+Acer,Aspire,15.6,1920x1080,INTEL CORE I3,4,1TB HDD,Intel HD Graphics??,Windows,2,
+Lenovo,THINKPAD,14,1920x1080,Intel Core i5,8??,256GB SSD_,Intel HD Graphics??,WINDOWS,1.6,800
+Lenovo,ThinkPad,14,1920x1080123,Intel Core i5,,,Intel HD Graphics,Windows??,1.6,
+,,13.3,2560x1600??,Intel Core i5,8,256GB SSD,Intel HD Graphics,,1.25,999
+dell,Inspiron123,14,1366x768,Intel Core i5,8,,Intel HD Graphics,Windows_,,650
+Dell,Inspiron,14,,,8,,,windows,1.8,650
+Dell,Inspiron,14,1366X768,Intel Core i5,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Acer??,Aspire,15.6,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics_,Windows,2,500
+Acer,,15.6,1920x1080,,,1tb hdd,Intel HD Graphics,windows,2.0GBB,500
+Acer,Aspire,15.6,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics,Windows,2,500
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16??,512GB SSD,NVIDIA GTX 1050,Windows,2.2,
+dell,Inspiron,14.0xx,1366x768,Intel Core i5,8,1TB HDD,intel hd graphics,Windows,,
+Lenovo123,THINKPAD,14,,Intel Core i5,8,,Intel HD Graphics,Windows,,800
+Acer,aspire,15.6,1920x1080,INTEL CORE I3,4,1TB HDD,INTEL HD GRAPHICS,Windows,2,500
+Acer,Aspire,15.6,1920x1080,,4,1tb hdd,Intel HD Graphics,Windows,,500GBB
+apple,MacBook Air??,,2560x1600,,8,256GB SSD,Intel HD Graphics,macOS,1.25,999GBB
+,Aspire,15.6,1920x1080,Intel Core i3,4,,Intel HD Graphics,Windows,2,500
+HP,,15.6??,,,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5,8,,Intel HD Graphics,windows,1.6,
+Apple,MacBook Air,13.3,2560x1600,INTEL CORE I5,8,256GB SSD,Intel HD Graphics,macOS,1.25,999
+,,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics,macos,1.25,999
+Dell,Inspiron,,1366X768,Intel Core i5,8GBB,1TB HDD,Intel HD Graphics123,Windows,1.8xx,650
+Lenovo,ThinkPad,14,,Intel Core i5,8,256GB SSD,INTEL HD GRAPHICS,Windows,1.6,800
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5??,8??,256GB SSD,Intel HD Graphics,,1.6,
+Dell,Inspiron,14,1366x768_,Intel Core i5,8??,1TB HDD,intel hd graphics,Windows,1.8,650
+Acer,Aspire_,15.6,1920x1080,Intel Core i3,4??,1TB HDD,Intel HD Graphics,Windows,2,500
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8,256gb ssd,Intel HD Graphics,macOS,1.25,999
+Acer,Aspire,15.6,1920x1080,Intel Core i3,,1TB HDD,Intel HD Graphics,Windows,2,500
+Apple,MacBook Air,13.3,2560x1600123,Intel Core i5,,,INTEL HD GRAPHICS,macOS_,1.25,999
+Acer,Aspire,15.6,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics123,Windows,2,500
+Lenovo,ThinkPad,14.0kg,,Intel Core i5,8,256GB SSD,INTEL HD GRAPHICS,WINDOWS,1.6,800
+Apple,,13.3,2560x1600,Intel Core i5,,256GB SSD,Intel HD Graphics,macOS,1.25,999
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5,8,,Intel HD Graphics,Windows,1.6GBB,
+Acer!!!,Aspire,15.6,1920x1080,,4,1tb hdd,Intel HD Graphics,Windows,2,500
+Acer,Aspire,15.6,1920x1080,Intel Core i3,4,1TB HDD_,Intel HD Graphics,Windows,,500
+Lenovo,thinkpad,14,1920x1080,intel core i5,,256GB SSD,Intel HD Graphics,Windows,,
+Apple,MacBook Air,,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics,macOS,1.25??,999
+Acer,Aspire,,1920x1080,Intel Core i3,4,1TB HDD,Intel HD Graphics,Windows,2,
+Dell,Inspiron,,1366x768_,Intel Core i5,8,1TB HDD,Intel HD Graphics,,1.8,
+,Aspire,,,INTEL CORE I3,4??,,,Windows,,500
+Dell,INSPIRON,14,1366x768,Intel Core i5,8,1tb hdd,Intel HD Graphics,Windows,1.8,
+HP,,15.6GBB,1920x1080,,16,512GB SSD123,,Windows,2.2,1200
+hp,Pavilion,,1920x1080,Intel Core i7!!!,,512GB SSD,,Windows123,2.2,1200
+Dell,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,,,1.8,650
+Apple!!!,MacBook Air,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics??,,1.25,999
+dell,Inspiron,14,1366x768,Intel Core i5,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+ACER,,15.6,,Intel Core i3,4,1TB HDD,Intel HD Graphics,WINDOWS,2,
+Lenovo,ThinkPad,,1920x1080,Intel Core i5,8,256GB SSD!!!,Intel HD Graphics,Windows,1.6,800
+HP,Pavilion123,15.6,1920x1080,,16,512GB SSD,NVIDIA GTX 1050,,2.2,
+Apple,MacBook Air,,,Intel Core i5,8,256GB SSD,Intel HD Graphics,macOS,1.25,999
+,MACBOOK AIR,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics,macOS,1.25GBB,999
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,,2.2,
+,thinkpad,14.0GBB,1920x1080,intel core i5,8,,,,,800
+HP,,15.6,1920x1080,Intel Core i7123,16,512GB SSD,NVIDIA GTX 1050,,2.2,1200
+Dell,Inspiron,14,1366x768,,8,1TB HDD,Intel HD Graphics,Windows,1.8,650
+Lenovo,,14,1920x1080,,8,256GB SSD,,Windows,,800
+,thinkpad,14,1920x1080??,,8,256GB SSD,Intel HD Graphics_,Windows,1.6xx,800
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+HP,Pavilion,15.6GBB,1920x1080,Intel Core i7,16,512GB SSD,,Windows,2.2,1200
+Acer??,aspire,15.6,1920x1080,Intel Core i3,4,1tb hdd,Intel HD Graphics,WINDOWS,2,500
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics,MACOS,1.25xx,999
+Acer,,15.6,1920x1080,,4,1TB HDD,Intel HD Graphics,Windows,2,500
+Acer,Aspire_,15.6,1920x1080,Intel Core i3,4,1TB HDD,,Windows,2,500
+Dell,,,,Intel Core i5,8,1TB HDD,Intel HD Graphics,windows,1.8,650
+Lenovo,ThinkPad,14,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6,800
+HP,Pavilion,15.6,1920x1080,INTEL CORE I7,16,512GB SSD,,Windows,2.2,1200
+Dell,Inspiron,14,1366x768,Intel Core i5_,,1TB HDD,intel hd graphics,Windows,1.8,650
+LENOVO,ThinkPad,14,1920x1080,Intel Core i5,8,256GB SSD,,WINDOWS,1.6??,800GBB
+Lenovo,,14,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,,1.6,800
+,Inspiron,14.0kg,1366x768,Intel Core i5,8,1TB HDD_,intel hd graphics,windows,1.8GBB,650
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,,256GB SSD,Intel HD Graphics,,1.25,999
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD,,,2.2,1200
+Dell,Inspiron,14,,Intel Core i5,8,1TB HDD,Intel HD Graphics,,1.8,650
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics,macOS??,1.25,999
+Acer,Aspire,15.6,1920X1080,,4,1TB HDD,Intel HD Graphics,Windows,2,500
+Lenovo,,14,1920x1080,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,,800
+HP,Pavilion,15.6,1920x1080,Intel Core i7,16,512GB SSD??,NVIDIA GTX 1050,Windows,2.2,1200
+Dell,Inspiron,14,1366x768??,Intel Core i5,8xx,1TB HDD,Intel HD Graphics!!!,Windows,1.8,650
+,ThinkPad_,,1920x1080,Intel Core i5,8,256GB SSD,,,1.6,800
+HP,Pavilion,15.6,1920x1080,intel core i7,16,512GB SSD,NVIDIA GTX 1050,,2.2,1200
+Lenovo,ThinkPad,14.0GBB,,Intel Core i5,8,256GB SSD,Intel HD Graphics,Windows,1.6GBB,800
+Apple,MacBook Air,13.3,2560x1600,Intel Core i5,8,256GB SSD,Intel HD Graphics!!!,macOS,1.25,999
+HP,Pavilion,15.6??,1920x1080??,Intel Core i7,16,512GB SSD,NVIDIA GTX 1050,Windows,2.2,1200
+,,15.6,1920x1080,Intel Core i7,,512GB SSD,NVIDIA GTX 1050,Windows,2.2??,
+Lenovo,,14,1920x1080,Intel Core i5,8,256GB SSD,intel hd graphics,Windows,1.6,800
+,Inspiron,14,,Intel Core i5,8,1TB HDD_,Intel HD Graphics,,1.8,
+Dell,Inspiron,,1366x768,INTEL CORE I5,8,1TB HDD,,Windows,1.8,650??
+Total,Total,Total,Total,Total,Total,Total,Total,Total,Total,Total
+Summary,Summary,Summary,Summary,Summary,Summary,Summary,Summary,Summary,Summary,Summary

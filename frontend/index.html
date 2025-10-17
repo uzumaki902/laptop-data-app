@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laptop SQL Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Laptop Database SQL Console</h1>
+
+    <label for="sqlInput">SQL Query</label>
+    <div class="meta">
+      <label for="tableSelect">Active table</label>
+      <select id="tableSelect">
+        <option value="laptops">laptops</option>
+      </select>
+      <button id="refreshDataset" class="small">Refresh preview</button>
+    </div>
+
+    <textarea id="sqlInput" rows="6" placeholder="Type SQL query here..."></textarea>
+
+    <div class="controls">
+      <button id="runQuery">Run Query</button>
+      <button id="loadAll">Load All</button>
+      <button id="clear">Clear</button>
+    </div>
+
+    <h2>Result</h2>
+    <div id="resultContainer" class="result">
+      <pre id="resultPre">No results yet</pre>
+      <table id="resultTable" style="display:none"></table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laptop SQL Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Laptop Database SQL Console</h1>
+
+    <label for="sqlInput">SQL Query</label>
+    <textarea id="sqlInput" rows="6" placeholder="Type SQL query here..."></textarea>
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Laptop SQL Console</title>
+      <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+      <main class="container">
+        <h1>Laptop Database SQL Console</h1>
+
+        <label for="sqlInput">SQL Query</label>
+        <textarea id="sqlInput" rows="6" placeholder="Type SQL query here..."></textarea>
+
+        <div class="controls">
+          <button id="runQuery">Run Query</button>
+          <button id="clear">Clear</button>
+        </div>
+
+        <h2>Result</h2>
+        <pre id="result" class="result">No results yet</pre>
+      </main>
+
+      <script src="script.js"></script>
+    </body>
+    </html>
+      <button id="clear">Clear</button>
